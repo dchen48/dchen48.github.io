@@ -35,35 +35,35 @@ h1 { font-size: clamp(35px, 5vw, 44px); line-height: 1.15; letter-spacing: -1.4p
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px 18px;
+  gap: 10px 20px;
   margin-top: 18px;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
-  line-height: 20px;
+  line-height: 24px;
 }
 .social a {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  min-height: 28px;
+  gap: 7px;
+  min-height: 32px;
   white-space: nowrap;
 }
 .icon-slot {
   display: grid;
   place-items: center;
-  width: 20px;
-  height: 20px;
-  flex: 0 0 20px;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
   line-height: 0;
 }
 .social-icon {
   display: block;
-  width: 18px;
-  height: 18px;
+  width: 22px;
+  height: 22px;
   object-fit: contain;
 }
 .social-icon[hidden] { display: none; }
-.social-label { display: block; line-height: 20px; }
+.social-label { display: block; line-height: 24px; }
 .social a:hover .social-label { text-decoration: underline; }
 .social a:hover { text-decoration: none; }
 
