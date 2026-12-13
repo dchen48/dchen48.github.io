@@ -59,9 +59,6 @@ h3 { font-size: 17px; line-height: 1.45; font-weight: 650; }
 .authors { font-size: 15px; color: var(--muted); margin-top: 4px; line-height: 1.5; }
 .authors strong { color: var(--ink); font-weight: 650; }
 .venue { color: var(--muted); font-size: 14px; font-style: italic; margin-top: 3px; line-height: 1.5; }
-.teaching-note { margin-bottom: 12px; }
-.compact { margin-bottom: 7px; }
-.compact h3 { font-size: 15px; font-weight: 550; }
 footer { display: flex; justify-content: flex-end; padding: 17px 0 32px; border-top: 1px solid var(--line); font-size: 13px; }
 @media (max-width: 640px) {
   .page { padding: 0 21px; }
