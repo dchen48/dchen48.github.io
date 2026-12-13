@@ -1,4 +1,4 @@
-/* Academic homepage — light, responsive, no external dependencies. */
+/* Academic homepage — light, responsive; brand icons use remote image assets. */
 :root {
   color-scheme: light;
   --ink: #202a35;
@@ -30,7 +30,28 @@ h1 { font-size: clamp(35px, 5vw, 44px); line-height: 1.15; letter-spacing: -1.4p
 .dot { padding: 0 3px; }
 .intro-text > p:not(.position) { margin-bottom: 12px; }
 .portrait { display: block; width: 100%; max-width: 150px; height: auto; border-radius: 6px; }
-.social { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 18px; font-size: 15px; font-weight: 600; }
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 17px;
+  margin-top: 18px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  white-space: nowrap;
+}
+.social-icon { width: 19px; height: 19px; flex: 0 0 19px; }
+.brand-icon { display: block; width: 24px; height: 24px; flex: 0 0 24px; object-fit: contain; }
+.brand-icon.linkedin { width: 21px; height: 21px; flex-basis: 21px; }
+.brand-icon[hidden] { display: none; }
+.social a:hover span { text-decoration: underline; }
+.social a:hover { text-decoration: none; }
 
 
 
